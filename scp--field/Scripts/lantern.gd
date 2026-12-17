@@ -1,6 +1,6 @@
 extends Node2D
 
-var power : float = 12.0
+var power : float = 100.0
 @onready var point_light_2d: PointLight2D = $PointLight2D
 @onready var timer: Timer = $Timer
 
