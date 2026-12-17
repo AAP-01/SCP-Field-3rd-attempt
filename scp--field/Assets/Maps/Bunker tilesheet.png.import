@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dx2qdeo4qotno"
-path="res://.godot/imported/Bunker tilesheet.png-fc821d32d1969b0a179ab664d39efdef.ctex"
+path="res://.godot/imported/Bunker tilesheet.png-03350236c8565a55acbbbaa82afbbce5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Props/Bunker tilesheet.png"
-dest_files=["res://.godot/imported/Bunker tilesheet.png-fc821d32d1969b0a179ab664d39efdef.ctex"]
+source_file="res://Assets/Maps/Bunker tilesheet.png"
+dest_files=["res://.godot/imported/Bunker tilesheet.png-03350236c8565a55acbbbaa82afbbce5.ctex"]
 
 [params]
 

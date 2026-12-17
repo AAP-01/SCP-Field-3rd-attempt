@@ -2,6 +2,7 @@ extends Node2D
 
 var power : float = 100.0
 @onready var point_light_2d: PointLight2D = $PointLight2D
+@onready var point_light_2d_child: PointLight2D = $PointLight2D/PointLight2D
 @onready var timer: Timer = $Timer
 
 signal light_activated_or_deactivated
@@ -20,6 +21,7 @@ func activate() -> void:
 	# Dead lantern
 	if power <= 0:
 		point_light_2d.enabled = false
+		point_light_2d_child.enabled = false
 		timer.stop()
 		light_activated_or_deactivated.emit()
 		
@@ -27,11 +29,13 @@ func activate() -> void:
 		# Turn off
 		if point_light_2d.enabled:
 			point_light_2d.enabled = false
+			point_light_2d_child.enabled = false
 			timer.paused = true
 			light_activated_or_deactivated.emit()
 		# Turn on
 		else:
 			point_light_2d.enabled = true
+			point_light_2d_child.enabled = true
 			timer.paused = false
 			light_activated_or_deactivated.emit()
 			
