@@ -6,6 +6,7 @@ class_name Darkness
 @onready var attack_speed_timer: Timer = $"Attack Speed"
 @onready var area_threat: Area_threat = $"."
 @onready var lantern = $"../../Player/Lantern"	# It goes back two times because Darkness is a child of Game Manager. Kepp that in mind
+@onready var hud: HUD = $"../../HUD"
 
 signal darkness_area_entered
 
@@ -41,4 +42,5 @@ func _on_countdown_before_attacking_timeout() -> void:
 func _on_attack_speed_timeout() -> void:
 	print("Darkness is attacking")
 	SingletonPlayerStats.health -= damage
+	hud.update_health()
 	print(SingletonPlayerStats.health)

@@ -1,0 +1,53 @@
+[gd_scene load_steps=2 format=3 uid="uid://bf2b31fpt0hcs"]
+
+[ext_resource type="Script" uid="uid://c5k4kk7epp4yh" path="res://Scripts/hud.gd" id="1_e0onf"]
+
+[node name="CanvasLayer" type="CanvasLayer"]
+script = ExtResource("1_e0onf")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Health Label" type="Label" parent="Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.24900001
+anchor_bottom = 0.035
+offset_left = 40.0
+offset_top = 512.0
+offset_right = 40.151978
+offset_bottom = 517.32
+theme_override_font_sizes/font_size = 20
+text = "HEALTHY/INJURED/CRITICAL"
+
+[node name="Ammunition Label" type="Label" parent="Control"]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.11800001
+anchor_bottom = 0.035
+offset_left = 40.0
+offset_top = 544.0
+offset_right = 40.063995
+offset_bottom = 549.32
+theme_override_font_sizes/font_size = 20
+text = "69 ROUNDS"
+
+[node name="Interact Label" type="Label" parent="Control"]
+layout_mode = 1
+visible = false
+anchors_preset = -1
+anchor_left = 0.45800003
+anchor_top = 0.88900006
+anchor_right = 0.541
+anchor_bottom = 0.93200004
+offset_left = 0.38397217
+offset_top = -0.072021484
+offset_right = -0.23199463
+offset_bottom = 0.063964844
+theme_override_font_sizes/font_size = 20
+text = "INTERACT"

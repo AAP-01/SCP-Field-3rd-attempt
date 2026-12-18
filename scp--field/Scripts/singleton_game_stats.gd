@@ -4,6 +4,8 @@ class_name GameStats
 
 var win : bool = false
 var in_interactible_zone : bool = false
+signal interactible_zone_changed(is_in_zone: bool)
+
 var threat_list : Array[ThreatData]	# Threats inserted in the game
 var field_code_list : Array[FieldCodeData]	# Field codes from the threat inserted into the game
 var area_list : Array[Area2D]	# Areas in the game

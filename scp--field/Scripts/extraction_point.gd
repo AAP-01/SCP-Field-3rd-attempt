@@ -15,10 +15,12 @@ func _on_body_exited(body: Node2D) -> void:
 	
 func show_prompt() -> void:
 	SingletonGameStats.in_interactible_zone = true
+	SingletonGameStats.interactible_zone_changed.emit(true)
 	interact_prompt.visible = true
 	
 func hide_prompt() -> void:
 	SingletonGameStats.in_interactible_zone = false
+	SingletonGameStats.interactible_zone_changed.emit(false)
 	interact_prompt.visible = false
 		
 func interact() -> void:
